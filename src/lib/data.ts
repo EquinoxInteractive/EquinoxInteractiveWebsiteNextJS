@@ -55,22 +55,6 @@ export const games: Game[] = [
   { slug: 'project-02', title: 'Project 02', status: 'coming-soon' },
   { slug: 'project-03', title: 'Project 03', status: 'coming-soon' },
 
-  /* Contoh game baru (hapus tanda komentar & isi):
-  {
-    slug: 'nama-game',
-    title: 'Nama Game',
-    status: 'released',
-    platform: 'PC',
-    tags: ['Co-Op'],
-    description: 'Deskripsi singkat game. Bagian ini akan ditebalkan.',
-    highlight: 'Bagian ini akan ditebalkan',
-    url: 'https://link-game.com',
-    image: namaGameImage,
-    imageAlt: 'Nama Game',
-    technologies: ['Unity', 'C#'],
-    meta: [{ value: '2026', label: 'Released' }, { value: '3D', label: 'Adventure' }],
-  },
-  */
 ];
 
 export const socialLinks = [

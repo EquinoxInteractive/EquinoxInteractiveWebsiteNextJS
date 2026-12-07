@@ -4,7 +4,6 @@ import { cn } from '@/lib/utils';
 
 const GLYPHS = '█▓▒░<>/\\[]{}=+*#%&01';
 
-/** Efek decode huruf acak -> teks asli (gaya terminal). */
 export function scramble(el: HTMLElement, finalText: string, duration = 900) {
   const start = performance.now();
   let raf = 0;
@@ -28,9 +27,7 @@ interface Props {
   text: string;
   className?: string;
   as?: 'span' | 'h2' | 'h3' | 'p';
-  /** jalankan saat hover */
   onHover?: boolean;
-  /** jalankan saat masuk viewport */
   onView?: boolean;
   duration?: number;
 }

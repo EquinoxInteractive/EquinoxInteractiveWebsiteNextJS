@@ -5,11 +5,6 @@ import { cn } from '@/lib/utils';
 const RAMP = ' .·:-=+*#%@';
 const NOISE = '01<>/\\[]{}#%&*+=';
 
-/**
- * Logo Equinox sebagai ASCII di <canvas> — versi RINGAN:
- * - Gambar dasar dirender SEKALI (tanpa loop animasi saat idle → 0% CPU).
- * - Hanya area kecil di sekitar kursor yang digambar ulang, dan hanya saat kursor di atas logo.
- */
 export default function AsciiLogo({ className, src = '/logo.png', cell = 10 }: { className?: string; src?: string; cell?: number }) {
   const wrap = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -20,7 +15,7 @@ export default function AsciiLogo({ className, src = '/logo.png', cell = 10 }: {
     const ctx = cv.getContext('2d')!;
     const cw = cell * 0.6;
     const ch = cell * 1.1;
-    const R = 70; // radius efek kursor (px)
+    const R = 70;
 
     let cols = 0, rows = 0, W = 0, H = 0, raf = 0, inside = false, lastT = 0;
     let mask = new Float32Array(0);
@@ -57,7 +52,6 @@ export default function AsciiLogo({ className, src = '/logo.png', cell = 10 }: {
       return c === ' ' ? null : { c, v };
     };
 
-    /** Gambar sel pada rentang [x0..x1]×[y0..y1]; area dibersihkan dulu. */
     const paint = (x0: number, y0: number, x1: number, y1: number, hover: boolean) => {
       x0 = Math.max(0, x0); y0 = Math.max(0, y0);
       x1 = Math.min(cols - 1, x1); y1 = Math.min(rows - 1, y1);
@@ -115,7 +109,6 @@ export default function AsciiLogo({ className, src = '/logo.png', cell = 10 }: {
       y0: Math.floor((mouse.y - R) / ch), y1: Math.ceil((mouse.y + R) / ch),
     });
 
-    // Loop lokal ~30fps, hanya aktif saat kursor berada di atas logo.
     const loop = (now: number) => {
       if (!inside) return;
       raf = requestAnimationFrame(loop);

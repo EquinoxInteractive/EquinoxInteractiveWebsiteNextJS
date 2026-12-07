@@ -1,10 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 
-/**
- * Video latar yang hemat: tidak dimuat di layar kecil / hemat data / reduced-motion,
- * dan otomatis pause saat hero tidak terlihat atau tab tidak aktif.
- */
 export default function HeroVideo() {
   const ref = useRef<HTMLVideoElement>(null);
   const [enabled, setEnabled] = useState(false);

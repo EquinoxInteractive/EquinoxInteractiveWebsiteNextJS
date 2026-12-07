@@ -10,11 +10,9 @@ interface RevealProps {
   delay?: number;
   y?: number;
   x?: number;
-  /** animasikan anak langsung secara berurutan */
   stagger?: number;
 }
 
-/** Reveal saat scroll memakai GSAP ScrollTrigger. */
 export default function Reveal({ children, className, delay = 0, y = 40, x = 0, stagger }: RevealProps) {
   const ref = useRef<HTMLDivElement>(null);
 

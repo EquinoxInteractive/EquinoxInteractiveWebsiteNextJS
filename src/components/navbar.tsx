@@ -50,7 +50,6 @@ export default function Navbar() {
         <nav className={cn('flex h-14 items-center justify-between border px-3 transition-all duration-500 md:px-4',
           scrolled ? 'border-border bg-background/95' : 'border-transparent bg-transparent')}>
           <a href="#home" onClick={(e) => go(e, '#home')} className="group flex min-w-0 items-center gap-3" data-cursor="HOME">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/logo.png" alt="Equinox Interactive" className="h-8 w-8 shrink-0 transition-transform duration-500 group-hover:rotate-[8deg] group-hover:scale-110 brightness-[.35] dark:brightness-100" />
             <span className="truncate font-orbitron text-sm font-bold sm:text-base">
               <span className="sm:hidden">Equinox</span>

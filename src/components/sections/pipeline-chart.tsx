@@ -1,7 +1,6 @@
 'use client';
 import { Bar, BarChart, Cell, LabelList, ResponsiveContainer, XAxis, YAxis } from 'recharts';
 
-/** Chart kecil (recharts); angkanya dihitung otomatis dari `games` di src/lib/data.ts. */
 export default function PipelineChart({ released, comingSoon }: { released: number; comingSoon: number }) {
   const data = [
     { name: 'Released', value: released },

@@ -61,7 +61,6 @@ export default function Preloader() {
   if (done) return null;
   return (
     <div ref={root} className="fixed inset-0 z-[110] flex flex-col items-center justify-center bg-background px-6" style={{ clipPath: 'inset(0 0 0% 0)' }}>
-      {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src="/logo.png" alt="" className="h-20 w-20 animate-floaty dark:brightness-100 brightness-[.35]" />
       <div className="mt-8 w-full max-w-md font-mono text-xs leading-relaxed text-muted-foreground">
         {LINES.slice(0, lines).map((l) => (

@@ -2,7 +2,6 @@
 import { useEffect, useRef } from 'react';
 import gsap from 'gsap';
 
-/** Cursor cincin halus; hanya aktif pada perangkat dengan pointer presisi. */
 export default function Cursor() {
   const ring = useRef<HTMLDivElement>(null);
   const label = useRef<HTMLSpanElement>(null);

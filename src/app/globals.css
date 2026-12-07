@@ -2,13 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-/* =====================================================
-   Equinox Interactive — Steel & Slate design system
-   Palet diambil langsung dari logo: slate gelap (#15181f–#1a1d24),
-   baja perak (#b0b3b8), abu menengah (#54575e), abu gelap (#2e3138).
-   Tanpa gradient — flat dan tegas.
-   ===================================================== */
-
 @layer base {
   :root {
     --background: 220 14% 93%;
@@ -68,7 +61,6 @@
     @apply bg-background text-foreground font-sans antialiased;
     transition: background-color 0.4s ease, color 0.4s ease;
   }
-  /* Grid teknis halus */
   body::before {
     content: '';
     position: fixed;
@@ -88,7 +80,6 @@
   ::-webkit-scrollbar-thumb:hover { background: hsl(var(--primary)); }
 }
 
-/* Lenis */
 html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
@@ -102,7 +93,6 @@ html.lenis, html.lenis body { height: auto; }
   .section-title {
     @apply font-orbitron font-bold tracking-tight text-4xl sm:text-5xl md:text-6xl leading-[1.05];
   }
-  /* Kurung sudut ala HUD */
   .brackets { position: relative; }
   .brackets::before, .brackets::after {
     content: ''; position: absolute; width: 14px; height: 14px; pointer-events: none;
@@ -120,7 +110,6 @@ html.lenis, html.lenis body { height: auto; }
   .nav-pill-link[data-active='true'] { @apply text-foreground; }
 }
 
-/* View Transition (theme switch) */
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 ::view-transition-old(root) { z-index: 1; }
 ::view-transition-new(root) { z-index: 9999; }

@@ -1,6 +1,5 @@
 import type Lenis from 'lenis';
 
-/** Shared Lenis instance so any component can drive the smooth scroll. */
 let instance: Lenis | null = null;
 
 export const setLenis = (l: Lenis | null) => {

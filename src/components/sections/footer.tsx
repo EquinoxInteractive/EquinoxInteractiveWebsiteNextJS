@@ -9,7 +9,6 @@ export default function Footer() {
         <div className="grid gap-12 md:grid-cols-3">
           <div className="text-center md:text-left">
             <div className="mb-4 flex items-center justify-center gap-3 md:justify-start">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src="/logo.png" alt="Equinox Interactive" className="h-10 w-10 brightness-[.35] dark:brightness-100" />
               <span className="font-orbitron text-lg font-bold">Equinox Interactive</span>
             </div>

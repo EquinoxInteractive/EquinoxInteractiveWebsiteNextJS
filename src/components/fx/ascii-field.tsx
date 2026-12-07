@@ -5,7 +5,6 @@ import { cn } from '@/lib/utils';
 const RAMP = ' ..·:+';
 const FONT = '"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace';
 
-/** Medan ASCII halus sebagai latar; bereaksi pada kursor. */
 export default function AsciiField({ className, cell = 16, strength = 0.32 }: { className?: string; cell?: number; strength?: number }) {
   const wrap = useRef<HTMLDivElement>(null);
   const canvas = useRef<HTMLCanvasElement>(null);
@@ -56,7 +55,7 @@ export default function AsciiField({ className, cell = 16, strength = 0.32 }: { 
     };
     const loop = (now: number) => {
       raf = requestAnimationFrame(loop);
-      if (!visible || document.hidden || now - last < 42) return; // ~24fps
+      if (!visible || document.hidden || now - last < 42) return;
       last = now;
       draw(now);
     };

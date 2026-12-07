@@ -1,5 +1,4 @@
 #!/usr/bin/env bash
-# Menarik repo referensi/skill yang kamu minta. Butuh internet + git + npm.
 set -e
 cd "$(dirname "$0")/.."
 

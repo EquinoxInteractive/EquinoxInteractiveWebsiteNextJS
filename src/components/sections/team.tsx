@@ -25,7 +25,6 @@ const KindIcon = ({ kind, className }: { kind: LinkKind; className?: string }) =
     <Globe className={className} aria-hidden />
   );
 
-/** Handle singkat dari link: github -> nama akun, website -> domain. */
 function handleOf(links: TeamMember['links']) {
   try {
     if (links.github) return '@' + new URL(links.github).pathname.split('/').filter(Boolean)[0];
@@ -53,7 +52,6 @@ function MemberCard({ m, i }: { m: TeamMember; i: number }) {
           className="object-cover grayscale contrast-110 transition-all duration-700 ease-out group-hover:scale-105 group-hover:grayscale-0" />
         <span className="absolute left-3 top-3 bg-background/80 px-2 py-1 font-mono text-[10px] tracking-[0.25em]">0{i + 1}</span>
 
-        {/* Overlay hover: hanya ikon untuk link yang diisi (perangkat dengan hover) */}
         {active.length > 0 && (
           <div className="absolute inset-0 hidden items-center justify-center gap-4 bg-background/75 opacity-0 transition-opacity duration-500 focus-within:opacity-100 group-hover:opacity-100 [@media(hover:hover)]:flex">
             {active.map((k) => (
@@ -76,7 +74,6 @@ function MemberCard({ m, i }: { m: TeamMember; i: number }) {
         <p className="mt-2 font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">{m.role}</p>
         <div className="mt-3 flex items-center justify-between gap-3">
           <span className="truncate font-mono text-[10px] text-muted-foreground">{handleOf(m.links)}</span>
-          {/* Perangkat sentuh (tanpa hover): ikon selalu terlihat di bawah kartu */}
           <div className="flex gap-2 [@media(hover:hover)]:hidden">
             {active.map((k) => (
               <a key={k} href={m.links[k]} target="_blank" rel="noopener noreferrer" aria-label={`${m.name} — ${label[k]}`}

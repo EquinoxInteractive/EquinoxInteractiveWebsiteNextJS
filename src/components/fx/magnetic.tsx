@@ -2,7 +2,6 @@
 import { useRef } from 'react';
 import gsap from 'gsap';
 
-/** Elemen "tertarik" ke kursor. */
 export default function Magnetic({ children, strength = 0.3, className }: { children: React.ReactNode; strength?: number; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const move = (e: React.MouseEvent) => {

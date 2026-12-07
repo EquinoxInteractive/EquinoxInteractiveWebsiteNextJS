@@ -5,7 +5,6 @@ import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { setLenis } from '@/lib/scroll';
 
-/** Lenis smooth scroll yang disinkronkan dengan ticker GSAP + ScrollTrigger. */
 export default function SmoothScroll() {
   useEffect(() => {
     gsap.registerPlugin(ScrollTrigger);

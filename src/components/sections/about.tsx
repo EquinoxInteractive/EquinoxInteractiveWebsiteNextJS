@@ -4,7 +4,6 @@ import { Card } from '../ui/card';
 import SectionHeader from './section-header';
 import { games, teamMembers } from '@/lib/data';
 
-/* Angka statistik dihitung otomatis dari data tim & game. */
 const releasedCount = games.filter((g) => g.status === 'released').length;
 const upcomingCount = games.filter((g) => g.status === 'coming-soon').length;
 const stats = [

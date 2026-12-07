@@ -1,6 +1,5 @@
 import { cn } from '@/lib/utils';
 
-/** Ticker teks tak berujung. Berisi frasa yang sudah ada di website. */
 export default function Marquee({ items, className, reverse }: { items: string[]; className?: string; reverse?: boolean }) {
   const row = [...items, ...items];
   return (
